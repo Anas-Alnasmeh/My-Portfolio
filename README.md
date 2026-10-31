@@ -1,6 +1,6 @@
 # Anas Alnasmeh — Personal Portfolio
 
-A sleek, modern single-page portfolio website for a Frontend Web Developer, designed and built from scratch with custom CSS and fluid motion design.
+A sleek, modern single-page portfolio website for a Frontend Developer, designed and built from scratch with custom CSS and fluid motion design.
 
 ![React 19](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)
 ![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=flat-square&logo=vite)

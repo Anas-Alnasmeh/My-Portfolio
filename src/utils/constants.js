@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: "Anas Alnasmeh",
-  role: "Frontend Web Developer",
+  role: "Frontend Developer",
   tagline: "I build interfaces that feel as good as they look.",
   location: "Available for remote work",
   email: "anas.kin.alnasmeh@gmail.com",

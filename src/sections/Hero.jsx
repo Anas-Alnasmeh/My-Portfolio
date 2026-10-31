@@ -6,7 +6,7 @@ import { PROFILE } from "../utils/constants";
 import MagneticButton from "../components/MagneticButton";
 import "./hero.css";
 
-const ROLES = ["Frontend Web Developer", "React Specialist", "UI Craftsman"];
+const ROLES = ["Frontend Developer", "React Specialist", "UI Craftsman"];
 
 function useTypingEffect(words, { typingSpeed = 70, deletingSpeed = 40, pause = 1600 } = {}) {
   const [index, setIndex] = useState(0);
