@@ -6,9 +6,17 @@ import { PROFILE } from "../utils/constants";
 import MagneticButton from "../components/MagneticButton";
 import "./hero.css";
 
-const ROLES = ["Frontend Developer", "React Specialist", "UI Craftsman"];
+const ROLES = [
+  "Full-Stack Developer",
+  "React Specialist",
+  "UI Craftsman",
+  "Secure Authentication",
+];
 
-function useTypingEffect(words, { typingSpeed = 70, deletingSpeed = 40, pause = 1600 } = {}) {
+function useTypingEffect(
+  words,
+  { typingSpeed = 70, deletingSpeed = 40, pause = 1600 } = {},
+) {
   const [index, setIndex] = useState(0);
   const [text, setText] = useState("");
   const [deleting, setDeleting] = useState(false);
@@ -25,9 +33,13 @@ function useTypingEffect(words, { typingSpeed = 70, deletingSpeed = 40, pause = 
     } else {
       timeout = setTimeout(
         () => {
-          setText((t) => (deleting ? current.slice(0, t.length - 1) : current.slice(0, t.length + 1)));
+          setText((t) =>
+            deleting
+              ? current.slice(0, t.length - 1)
+              : current.slice(0, t.length + 1),
+          );
         },
-        deleting ? deletingSpeed : typingSpeed
+        deleting ? deletingSpeed : typingSpeed,
       );
     }
 
@@ -88,9 +100,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         >
-          {PROFILE.tagline} I turn designs and requirements into fast,
-          accessible React applications — with the kind of polish that
-          usually gets left for "later."
+          {PROFILE.overview}
         </motion.p>
 
         <motion.div
@@ -105,7 +115,9 @@ export default function Hero() {
             className="btn btn-primary"
             onClick={(e) => {
               e.preventDefault();
-              document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+              document
+                .getElementById("projects")
+                ?.scrollIntoView({ behavior: "smooth" });
             }}
           >
             View my work
@@ -125,13 +137,16 @@ export default function Hero() {
 
       <motion.button
         className="hero__scroll-cue"
-        onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
+        onClick={() =>
+          document
+            .getElementById("about")
+            ?.scrollIntoView({ behavior: "smooth" })
+        }
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 0.6 }}
         aria-label="Scroll to About section"
       >
-        <span>Scroll</span>
         <motion.span
           animate={{ y: [0, 6, 0] }}
           transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
