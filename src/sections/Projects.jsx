@@ -1,4 +1,7 @@
-import { HiOutlineArrowUpRight, HiOutlineCodeBracketSquare } from "react-icons/hi2";
+import {
+  HiOutlineArrowUpRight,
+  HiOutlineCodeBracketSquare,
+} from "react-icons/hi2";
 import Reveal from "../components/Reveal";
 import { PROJECTS } from "../data/projects";
 import "./projects.css";
@@ -17,7 +20,11 @@ export default function Projects() {
 
         <div className="projects__grid">
           {PROJECTS.map((project, i) => (
-            <Reveal key={project.id} className="project-card glass-panel" delay={i * 0.12}>
+            <Reveal
+              key={project.id}
+              className="project-card glass-panel"
+              delay={i * 0.12}
+            >
               <div className="project-card__media" aria-hidden="true">
                 <img src={project.image} alt={project.title} />
               </div>
@@ -35,15 +42,17 @@ export default function Projects() {
                 </ul>
 
                 <div className="project-card__actions">
-                  <a
-                    href={project.github}
-                    className="btn-icon"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={`View ${project.title} source on GitHub`}
-                  >
-                    <HiOutlineCodeBracketSquare size={18} />
-                  </a>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      className="btn-icon"
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={`View ${project.title} source on GitHub`}
+                    >
+                      <HiOutlineCodeBracketSquare size={18} />
+                    </a>
+                  )}
                   <a
                     href={project.demo}
                     className="btn btn-secondary project-card__demo-btn"

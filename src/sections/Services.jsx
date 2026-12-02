@@ -1,22 +1,22 @@
 import {
-  HiOutlineDeviceTablet,
-  HiOutlineCodeBracket,
-  HiOutlineCpuChip,
-  HiOutlineRocketLaunch,
+  HiOutlineComputerDesktop,
+  HiOutlineServer,
   HiOutlineCircleStack,
   HiOutlineBolt,
+  HiOutlineCodeBracket,
+  HiOutlineArrowPathRoundedSquare,
 } from "react-icons/hi2";
 import Reveal from "../components/Reveal";
 import { SERVICES } from "../data/services";
 import "./services.css";
 
 const ICON_MAP = {
-  HiOutlineDeviceTablet,
-  HiOutlineCodeBracket,
-  HiOutlineCpuChip,
-  HiOutlineRocketLaunch,
+  HiOutlineComputerDesktop,
+  HiOutlineServer,
   HiOutlineCircleStack,
   HiOutlineBolt,
+  HiOutlineCodeBracket,
+  HiOutlineArrowPathRoundedSquare,
 };
 
 export default function Services() {
@@ -27,8 +27,8 @@ export default function Services() {
           <p className="eyebrow">services</p>
           <h2 className="section-title">How I can help</h2>
           <p className="section-desc">
-            From a single landing page to the frontend of a full product —
-            here's where I typically plug in.
+            From intuitive interfaces to reliable backends — here's how I build
+            complete web applications.
           </p>
         </div>
 

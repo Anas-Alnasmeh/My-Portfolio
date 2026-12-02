@@ -15,7 +15,6 @@ export const PROJECTS = [
     description:
       "Developed a responsive university events guide that organizes and displays event information using JSON data, providing students with an accessible and user-friendly browsing experience.",
     stack: ["HTML", "CSS", "JavaScript", "Bootstrap", "JSON"],
-    github: "https://github.com/Anas-Alnasmeh/Events-Guide",
     demo: "https://anas-alnasmeh.github.io/Events-Guide",
     image: "/images/projects/events-guide.png",
   },
@@ -25,7 +24,6 @@ export const PROJECTS = [
     description:
       "Developed a modern, responsive restaurant website featuring an interactive menu, image gallery, table reservation form, and contact section.",
     stack: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/Anas-Alnasmeh/KIN-Modern-Asian-Cuisine-Website",
     demo: "https://dulcet-youtiao-53946d.netlify.app",
     image: "/images/projects/kin.png",
   },

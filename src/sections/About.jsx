@@ -32,16 +32,16 @@ export default function About() {
               Building for the person on the other side of the screen.
             </h2>
             <p className="section-desc" style={{ marginTop: "var(--space-4)" }}>
-              I'm a frontend developer who cares about the details most people
-              skip — focus states, loading skeletons, the 200ms that make an
-              interaction feel instant instead of laggy. I work mainly in
-              React, and I treat accessibility and performance as part of the
-              design, not an afterthought.
+              I'm a Full-Stack Developer who builds complete web applications —
+              from responsive interfaces to the APIs and databases behind them.
+              I work with React and Next.js on the frontend, and Node.js and
+              Express.js on the backend, focusing on clean code, performance,
+              and reliable user experiences.
             </p>
             <p className="section-desc" style={{ marginTop: "var(--space-3)" }}>
-              When I'm not shipping interfaces, I'm usually refining a design
-              system detail or reading through a spec I didn't need to read —
-              just to understand the "why" behind the API.
+              When I'm not building features, I'm refining an API or optimizing
+              a database query — always looking beyond the interface to
+              understand how everything works together.
             </p>
           </Reveal>
 

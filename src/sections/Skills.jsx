@@ -31,8 +31,7 @@ export default function Skills() {
           <p className="eyebrow">skills</p>
           <h2 className="section-title">What I bring to a codebase</h2>
           <p className="section-desc">
-            A working toolkit, grouped the way I actually reach for it — not
-            an alphabetical wall of logos.
+            A working toolkit, grouped the way I actually reach for it
           </p>
         </div>
 
