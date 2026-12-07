@@ -5,7 +5,7 @@ export const NAV_ITEMS = [
   { id: "services", file: "services.jsx", label: "Services" },
   { id: "projects", file: "projects.jsx", label: "Projects" },
   // { id: "certificates", file: "certificates.jsx", label: "Certificates" },
-  { id: "testimonials", file: "testimonials.jsx", label: "Testimonials" },
-  { id: "blog", file: "blog.jsx", label: "Blog" },
+  { id: "methodology", file: "methodology.jsx", label: "Methodology" },
+  { id: "achievements", file: "achievements.jsx", label: "Achievements" },
   { id: "contact", file: "contact.jsx", label: "Contact" },
 ];

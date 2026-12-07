@@ -8,8 +8,8 @@ import Skills from "./sections/Skills";
 import Services from "./sections/Services";
 import Projects from "./sections/Projects";
 // import Certificates from "./sections/Certificates";
-import Testimonials from "./sections/Testimonials";
-import Blog from "./sections/Blog";
+import Methodology from "./sections/Methodology";
+import Achievements from "./sections/Achievements";
 import Contact from "./sections/Contact";
 
 export default function App() {
@@ -44,8 +44,8 @@ export default function App() {
         <Services />
         <Projects />
         {/* <Certificates /> */}
-        <Testimonials />
-        <Blog />
+        <Methodology />
+        <Achievements />
         <Contact />
       </main>
 

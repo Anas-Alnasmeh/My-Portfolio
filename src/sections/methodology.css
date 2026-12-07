@@ -1,10 +1,10 @@
-.testimonials__grid {
+.methodology__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-5);
 }
 
-.testimonial-card {
+.methodology-card {
   padding: var(--space-6);
   display: flex;
   flex-direction: column;
@@ -12,29 +12,49 @@
   transition: transform var(--dur-base) var(--ease-standard), border-color var(--dur-base) var(--ease-standard);
 }
 
-.testimonial-card:hover {
+.methodology-card:hover {
   transform: translateY(-4px);
   border-color: var(--border-hairline-strong);
 }
 
-.testimonial-card__mark {
-  color: var(--accent-violet);
+.methodology-card__header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.methodology-card__number {
+  position: absolute;
+  left: 0;
+  color: var(--text-tertiary);
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  font-weight: 700;
   opacity: 0.8;
 }
 
-.testimonial-card__quote {
+.methodology-card__title {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  margin-top: var(--space-2);
+  color: var(--text-primary);
+}
+
+.methodology-card__mark {
+  display: flex;
+  justify-content: center;
+  color: var(--accent-violet);
+  opacity: 0.9;
+}
+
+.methodology-card__quote {
   color: var(--text-secondary);
   font-size: var(--fs-sm);
   flex: 1;
 }
 
-.testimonial-card__author {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-}
-
-.testimonial-card__avatar {
+.methodology-card__avatar {
   width: 38px;
   height: 38px;
   border-radius: 50%;
@@ -48,19 +68,19 @@
   font-size: var(--fs-sm);
 }
 
-.testimonial-card__name {
+.methodology-card__name {
   font-size: var(--fs-sm);
   color: var(--text-primary);
   font-weight: 600;
 }
 
-.testimonial-card__role {
+.methodology-card__role {
   font-size: var(--fs-2xs);
   color: var(--text-tertiary);
 }
 
 @media (max-width: 900px) {
-  .testimonials__grid {
+  .methodology__grid {
     grid-template-columns: 1fr;
   }
 }
