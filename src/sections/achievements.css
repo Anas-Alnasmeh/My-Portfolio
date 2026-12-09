@@ -1082,6 +1082,10 @@
 
   }
 
+  .hackathon__gallery-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .hackathon__overview,
   .hackathon__contribution,
   .hackathon__outcome-card {
